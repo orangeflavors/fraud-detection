@@ -22,13 +22,14 @@ import seaborn as sns
 import warnings
 import os
 import time
+from matplotlib import rcParams
 
 warnings.filterwarnings('ignore')
 
 # 中文显示
-plt.rcParams['font.sans-serif'] = ['SimHei', 'Microsoft YaHei', 'DejaVu Sans']
-plt.rcParams['axes.unicode_minus'] = False
-sns.set_style('whitegrid')
+sns.set_theme(style='whitegrid')
+rcParams['font.family'] = ['SimHei']
+rcParams['axes.unicode_minus'] = False
 
 from sklearn.model_selection import train_test_split, StratifiedKFold, cross_val_score
 from sklearn.model_selection import GridSearchCV
