@@ -4,11 +4,17 @@ __pycache__/
 *.pyo
 
 # virtual environment
+.venv/
 venv/
 env/
 
 # IDE
 .idea/
+
+# Data & outputs
+data/
+figures/
+models/
 
 # OS
 .DS_Store
